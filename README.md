@@ -19,14 +19,7 @@ Projet réalisé dans le cadre du module DataOps, ENSA Al Hoceima.
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    A[Fichiers NYC TLC<br/>Parquet, CSV] --> B[Volume raw]
-    B -->|Auto Loader| C[Bronze]
-    C -->|Nettoyage, enrichissement| D[Silver]
-    D -->|Agrégation| E[Gold]
-    E --> F[Dashboard]
-```
+![Architecture](docs/architecture.png)
 
 | Couche | Schéma | Rôle |
 |---|---|---|
